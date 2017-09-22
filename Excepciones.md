@@ -64,12 +64,14 @@ Esta clase es la red que atrapa cualquier excepción no manejada. Da tratamiendo
 ### Grillas
 
 - Grilla, sin datos
+- - AA BB
+- - AA CC
 
 - Grilla, error al ejecutar
 
 - Grilla detalle, sin datos
 
--  Grilla detalle, error al ejecutar
+- Grilla detalle, error al ejecutar
 
 
 ### Formulario
