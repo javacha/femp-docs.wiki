@@ -2,9 +2,9 @@
 # Excepciones
 
 
-##Manejo server
+## Manejo server
 
-###DAO
+### DAO
 
 La clase de acceso a datos deberá consumir algún backend SAM a través de una clase SamXXXXService determinada, por ejemplo SamHostService, SamSPService, etc.
 A nivel de DAO retornaremos algunas de la sigs. excepciones:
@@ -25,7 +25,7 @@ try {
 
 
 
-###Service
+### Service
 El service asociado a un circuito funcional deberá realizar el catch de las excepciones NotOkException cuando necesite hacer un manejo específico de las respuestas obtenidas. 
 
 <i class="icon-file"></i>##Manejo front-end
