@@ -71,6 +71,16 @@ Esta clase es la red que atrapa cualquier excepción no manejada. Da tratamiendo
 
 -  Grilla detalle, error al ejecutar
 
+
+### Formulario
+
+- Submit, validaciones
+
+- Llamada Ajax, mensaje funcional
+
+- Llamada Ajax, error al ejecutar
+
+
 ----
 
 
