@@ -61,6 +61,17 @@ Esta clase es la red que atrapa cualquier excepción no manejada. Da tratamiendo
 ## Manejo front-end
 
 
+### Grillas
+
+- Grilla, sin datos
+
+- Grilla, error al ejecutar
+
+- Grilla detalle, sin datos
+
+-  Grilla detalle, error al ejecutar
+
+----
 
 
 # H1 Headers (Underline)
