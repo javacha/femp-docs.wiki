@@ -18,7 +18,9 @@ A nivel de DAO retornaremos algunas de la sigs. excepciones:
 
 
 ### Service
-El service asociado a un circuito funcional deberá realizar el catch de las excepciones NotOkException cuando necesite hacer un manejo específico de las respuestas obtenidas. Ejemplos:
+El service asociado a un circuito funcional deberá realizar el catch de las excepciones NotOkException cuando necesite hacer un manejo específico de las respuestas obtenidas. 
+También tiene la opción de realizar el catch de DataAccessException para manejar hacer un manejo específico del error obtenida, o dejar que suba hasta el handler de excepciones.
+Ejemplos:
 
 ```java
 try {
