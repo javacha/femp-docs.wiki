@@ -1,7 +1,3 @@
-
-# Excepciones
-
-
 ## Manejo server
 
 ### DAO
@@ -24,23 +20,23 @@ Ejemplos:
 
 ```java
 try {
-	saldo = cuentasDao.getSaldoByCuenta(cuenta);
+    saldo = cuentasDao.getSaldoByCuenta(cuenta);
 } catch (NotOKException e) {
-	if (ERROR_SIN_SALDO.equals(e.getExceptionCode())) {
-		saldo = 0.00;
-	}
+    if (ERROR_SIN_SALDO.equals(e.getExceptionCode())) {
+      saldo = 0.00;
+    }
 }
 ```
 
 ```java
 try {
-	haberesDao.agregarOperacion(pagoBean);
+    haberesDao.agregarOperacion(pagoBean);
 } catch (NotOKException e) {
-	if(ERROR_EMPLEADO_DUPLICADO.equals(e.getExceptionCode())){		
-		throw new BusinessException(messageSource.getMessage(KEY_ERROR_MSJ_EMPLEADO_DUPLICADO,null, LocaleContextHolder.getLocale()));
-	}else{
-		throw new BusinessException(e.getExceptionMsg());
-	}
+    if(ERROR_EMPLEADO_DUPLICADO.equals(e.getExceptionCode())){		
+        throw new BusinessException(messageSource.getMessage(KEY_ERROR_MSJ_EMPLEADO_DUPLICADO,null, LocaleContextHolder.getLocale()));
+    }else{
+        throw new BusinessException(e.getExceptionMsg());
+    }
 }
 ```
 
