@@ -64,28 +64,25 @@ Esta clase es la red que atrapa cualquier excepción no manejada. Da tratamiendo
 ### Grillas
 
 - Grilla, sin datos
--- Dentro de grilla se muestra en azul mensaje genérico puesto en el template  ("no hay datos")
+-- Dentro de grilla se muestra en azul mensaje que corresponda puesto en el template 
 
 ![](https://github.com/javacha/femp-docs/blob/master/excepciones/img/1.%20grilla-sin-datos.png)
 
 - Grilla, error funcional
--- Dentro de grilla en azul se muestra mensaje genérico puesto en el template  ("no hay datos")
+-- Dentro de grilla en azul se muestra mensaje genérico ("no hay datos")
 -- Stack de errores en rojo se muestra mensaje BussinessException
 
 - Grilla, error al ejecutar
--- Dentro de grilla en azul se muestra mensaje genérico puesto en el template  ("no hay datos")
+-- Dentro de grilla en azul se muestra mensaje genérico ("no hay datos")
 -- Stack de errores en rojo se muestra mensaje DataAccessException
 
 
-- Grilla / detalle, sin datos
--- Dentro de grilla en azul se muestra mensaje genérico puesto en el template  ("no hay datos")
-
 - Grilla, error funcional
--- Dentro de grilla en azul se muestra mensaje genérico puesto en el template  ("no hay datos")
+-- Dentro de grilla en azul se muestra mensaje genérico  ("no hay datos")
 -- Stack de errores en rojo se muestra mensaje BussinessException
 
 - Grilla / detalle, error al ejecutar
--- Dentro de grilla en azul se muestra mensaje generico puesto en el template  ("no hay datos")
+-- Dentro de grilla en azul se muestra mensaje generico  ("no hay datos")
 -- Stack de errores en rojo se muestra mensaje DataAccessException
 
 
