@@ -7,7 +7,7 @@
 ### DAO
 
 La clase de acceso a datos deberá consumir algún backend SAM a través de una clase SamXXXXService determinada, por ejemplo SamHostService, SamSPService, etc.
-A nivel de DAO retornaremos algunas de la sigs. excepciones:
+<br>A nivel de DAO retornaremos algunas de la sigs. excepciones:
 
 - DataAccessException: en caso que haya ocurrido un error de comunicaciones, etc. Algo que impida la correcta ejecución del requerimiento.
 
