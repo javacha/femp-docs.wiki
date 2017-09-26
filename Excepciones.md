@@ -6,8 +6,8 @@
 
 ### DAO
 
-La clase de acceso a datos deberá consumir algún backend SAM a través de una clase SamXXXXService determinada, por ejemplo SamHostService, SamSPService, etc.
-<br>A nivel de DAO retornaremos algunas de la sigs. excepciones:
+La clase de acceso a datos deberá consumir algún backend SAM a través de una clase SamXXXXService determinada, por ejemplo SamHostService, SamSPService, etc.   
+A nivel de DAO retornaremos algunas de la sigs. excepciones:
 
 - DataAccessException: en caso que haya ocurrido un error de comunicaciones, etc. Algo que impida la correcta ejecución del requerimiento.
 
@@ -42,8 +42,6 @@ try {
 }
 ```
 
-![](https://github.com/javacha/femp-docs/blob/master/excepciones/img/img2.png)
-> Tabla 1. Ejemplo de BussinessException
 
 
 
